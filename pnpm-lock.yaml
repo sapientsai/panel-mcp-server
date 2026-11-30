@@ -213,8 +213,8 @@ importers:
         specifier: ^15.0.0
         version: 15.1.0
       functype:
-        specifier: ^1.18.0
-        version: 1.27.1
+        specifier: ^2.2.2
+        version: 2.5.0
       somamcp:
         specifier: ^2.0.0
         version: 2.10.1
@@ -1356,6 +1356,10 @@ packages:
 
   functype@1.27.1:
     resolution: {integrity: sha512-yucEaZi4dZyBEchAKc0ZYP1edeOcPYxqoWqmWJCbxg1ERDTit1Y+cjF4sbsV4wcFIXswiHReojqw+C26g1MB9w==}
+    hasBin: true
+
+  functype@2.5.0:
+    resolution: {integrity: sha512-B50xlCykfmju+dObsxwwLgk8XKttTtb7lkVNtaZdKnJG7OiSZUUc2xXyYlGFn7vxdQuVHrGey4hmw4SU0OtDKg==}
     hasBin: true
 
   get-tsconfig@4.14.3:
@@ -3062,6 +3066,8 @@ snapshots:
       functype: 1.27.1
 
   functype@1.27.1: {}
+
+  functype@2.5.0: {}
 
   get-tsconfig@4.14.3:
     dependencies:

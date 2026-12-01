@@ -213,8 +213,8 @@ importers:
         specifier: ^15.0.0
         version: 15.1.0
       functype:
-        specifier: ^1.18.0
-        version: 1.27.1
+        specifier: ^2.2.2
+        version: 2.5.0
       somamcp:
         specifier: ^2.0.0
         version: 2.11.1

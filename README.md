@@ -1,5 +1,7 @@
 # Panel MCP Server
 
+[![panel-mcp-server MCP server](https://glama.ai/mcp/servers/sapientsai/panel-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/sapientsai/panel-mcp-server)
+
 An MCP (Model Context Protocol) server that provides LLM council workflow tools for multi-model queries, debates, and reviews.
 
 ## Overview
